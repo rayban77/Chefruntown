@@ -1,0 +1,8 @@
+{
+    "java.completion.enabled": false,
+    "java.debug.settings.enableRunDebugCodeLens": false,
+    "cSpell.ignoreWords": [
+        "laravel",
+        "mix"
+    ]
+}
