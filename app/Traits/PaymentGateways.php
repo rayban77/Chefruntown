@@ -26,7 +26,7 @@ trait PaymentGateWays
             if ($request->input('stripeToken')) {
 
                 $gateway = Omnipay::create('Stripe');
-                $gateway->setApiKey('sk_test_51HgCjYGxjJAhKGdgjU63zyICWZHOVq0tOIV4IuajdSJKB50XohGxt75jTQos8az9GvHzEaQotVoWTkfhcaujxgy800lIbwcCZH');
+                //$gateway->setApiKey('sk_test_51HgCjYGxjJAhKGdgjU63zyICWZHOVq0tOIV4IuajdSJKB50XohGxt75jTQos8az9GvHzEaQotVoWTkfhcaujxgy800lIbwcCZH');
 
                 $token = $request->input('stripeToken');
 
